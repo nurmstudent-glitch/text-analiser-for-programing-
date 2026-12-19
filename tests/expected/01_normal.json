@@ -1,0 +1,20 @@
+{
+  "words": 6,
+  "characters": 29,
+  "characters_without_spaces": 24,
+  "letters": 22,
+  "digits": 0,
+  "sentences": 2,
+  "vowels": 7,
+  "consonants": 15,
+  "longest_word": "Python",
+  "shortest_word": "I",
+  "word_frequency": {
+    "fun": 1,
+    "i": 1,
+    "is": 1,
+    "like": 1,
+    "python": 2
+  },
+  "most_frequent_word": "python"
+}

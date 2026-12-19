@@ -1,0 +1,18 @@
+{
+  "words": 3,
+  "characters": 16,
+  "characters_without_spaces": 14,
+  "letters": 11,
+  "digits": 0,
+  "sentences": 3,
+  "vowels": 5,
+  "consonants": 6,
+  "longest_word": "Three",
+  "shortest_word": "One",
+  "word_frequency": {
+    "one": 1,
+    "three": 1,
+    "two": 1
+  },
+  "most_frequent_word": "one"
+}

@@ -1,0 +1,17 @@
+{
+  "words": 4,
+  "characters": 16,
+  "characters_without_spaces": 13,
+  "letters": 12,
+  "digits": 0,
+  "sentences": 1,
+  "vowels": 4,
+  "consonants": 8,
+  "longest_word": "Cat",
+  "shortest_word": "Cat",
+  "word_frequency": {
+    "cat": 3,
+    "dog": 1
+  },
+  "most_frequent_word": "cat"
+}

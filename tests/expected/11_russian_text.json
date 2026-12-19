@@ -1,0 +1,18 @@
+{
+  "words": 4,
+  "characters": 26,
+  "characters_without_spaces": 23,
+  "letters": 21,
+  "digits": 0,
+  "sentences": 2,
+  "vowels": 7,
+  "consonants": 14,
+  "longest_word": "прекрасен",
+  "shortest_word": "мир",
+  "word_frequency": {
+    "мир": 2,
+    "прекрасен": 1,
+    "привет": 1
+  },
+  "most_frequent_word": "мир"
+}

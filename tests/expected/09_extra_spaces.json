@@ -1,0 +1,17 @@
+{
+  "words": 2,
+  "characters": 14,
+  "characters_without_spaces": 7,
+  "letters": 7,
+  "digits": 0,
+  "sentences": 0,
+  "vowels": 3,
+  "consonants": 4,
+  "longest_word": "blue",
+  "shortest_word": "red",
+  "word_frequency": {
+    "blue": 1,
+    "red": 1
+  },
+  "most_frequent_word": "blue"
+}

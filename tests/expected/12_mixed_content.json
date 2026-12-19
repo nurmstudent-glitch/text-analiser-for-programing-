@@ -1,0 +1,20 @@
+{
+  "words": 6,
+  "characters": 27,
+  "characters_without_spaces": 21,
+  "letters": 10,
+  "digits": 7,
+  "sentences": 2,
+  "vowels": 7,
+  "consonants": 3,
+  "longest_word": "2026",
+  "shortest_word": "AI",
+  "word_frequency": {
+    "100": 1,
+    "2026": 1,
+    "ai": 2,
+    "cool": 1,
+    "is": 1
+  },
+  "most_frequent_word": "ai"
+}

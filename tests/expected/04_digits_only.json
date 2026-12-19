@@ -1,0 +1,17 @@
+{
+  "words": 2,
+  "characters": 9,
+  "characters_without_spaces": 8,
+  "letters": 0,
+  "digits": 8,
+  "sentences": 0,
+  "vowels": 0,
+  "consonants": 0,
+  "longest_word": "12345",
+  "shortest_word": "678",
+  "word_frequency": {
+    "12345": 1,
+    "678": 1
+  },
+  "most_frequent_word": "12345"
+}

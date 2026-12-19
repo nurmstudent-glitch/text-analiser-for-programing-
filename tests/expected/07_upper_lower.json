@@ -1,0 +1,16 @@
+{
+  "words": 3,
+  "characters": 17,
+  "characters_without_spaces": 15,
+  "letters": 15,
+  "digits": 0,
+  "sentences": 0,
+  "vowels": 6,
+  "consonants": 9,
+  "longest_word": "HELLO",
+  "shortest_word": "HELLO",
+  "word_frequency": {
+    "hello": 3
+  },
+  "most_frequent_word": "hello"
+}

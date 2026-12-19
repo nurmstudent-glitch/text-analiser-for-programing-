@@ -1,0 +1,19 @@
+{
+  "words": 4,
+  "characters": 25,
+  "characters_without_spaces": 22,
+  "letters": 15,
+  "digits": 0,
+  "sentences": 3,
+  "vowels": 6,
+  "consonants": 9,
+  "longest_word": "Wait",
+  "shortest_word": "Wait",
+  "word_frequency": {
+    "fine": 1,
+    "it's": 1,
+    "wait": 1,
+    "what": 1
+  },
+  "most_frequent_word": "fine"
+}
