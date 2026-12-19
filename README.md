@@ -1,5 +1,12 @@
 # Text Analyzer
 
+## Author
+Abdusaminov Nurmukhammad AI 25-9
+
+## Presentation and video
+- Presentation: https://docs.google.com/presentation/d/1HcjW1QfR1DqBs7bm-ZykZDzaZLiB6PNv/edit?usp=sharing&ouid=116441132648431382812&rtpof=true&sd=true
+- Video: https://drive.google.com/file/d/1TkBPfNA8FI5p2xEBkx_3T_h2udUQNpmj/view?usp=sharing
+
 A Python project that reads text from a file, analyzes it, and saves a report.
 
 ## Overview
@@ -95,5 +102,4 @@ Add screenshots after running the program:
 
 
 
-## Author
-Abdusaminov Nurmukhammad AI 25-9
+
