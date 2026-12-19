@@ -93,8 +93,7 @@ Add screenshots after running the program:
 - Presentation: add your public presentation link here after uploading the slides.
 - Video: add your video link here after recording and uploading it.
 
-## GitHub repository
-Add your repository URL here after creating it.
+
 
 ## Author
-Add your full name and course/group here.
+Abdusaminov Nurmukhammad AI 25-9
