@@ -1,0 +1,22 @@
+TEXT ANALYZER REPORT
+========================
+Words: 8
+Characters (with spaces): 52
+Characters (without spaces): 45
+Letters: 43
+Digits: 0
+Sentences: 2
+Vowels: 16
+Consonants: 27
+Longest word: analysis
+Shortest word: is
+Most frequent word: python (2)
+
+WORD FREQUENCY:
+analysis: 1
+easier: 1
+is: 1
+makes: 1
+python: 2
+text: 1
+useful: 1
